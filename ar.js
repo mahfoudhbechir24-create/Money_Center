@@ -14,6 +14,7 @@
     'Let’s save your money.': 'لنحافظ على مالك.', 'Saved': 'محفوظ', 'Saving': 'جارٍ الحفظ', 'Connecting': 'جارٍ الاتصال', 'Offline': 'غير متصل', 'Not saved': 'لم يُحفظ',
     'Press': 'اضغط', 'to add ·': 'للإضافة ·', 'to switch': 'للتنقل', 'Loading your money…': 'جارٍ تحميل بياناتك…',
     // home
+    'Your profile': 'ملفك الشخصي', 'Tap the picture to change it': 'اضغط على الصورة لتغييرها', 'Remove picture': 'حذف الصورة', 'Phone': 'الهاتف', 'City': 'المدينة', 'Email': 'البريد الإلكتروني', 'Uploading…': 'جارٍ الرفع…', 'That picture could not be added. Try another one.': 'تعذّرت إضافة الصورة. جرّب صورة أخرى.', 'Choose a picture': 'اختر صورة',
     'Sign out': 'تسجيل الخروج', 'You will need your email and password to come back': 'ستحتاج بريدك وكلمة المرور للعودة',
     'Set the real amounts': 'اضبط المبالغ الحقيقية', 'Look and language': 'الشكل واللغة', 'Colors, English or العربية': 'الألوان واللغة', 'Dark mode': 'الوضع الداكن', 'Week and currency': 'الأسبوع والعملة', 'Name, saving goal, payday, MRU rate': 'الاسم، هدف الادخار، يوم الراتب، سعر الأوقية',
     'App lock': 'قفل التطبيق', 'On · passcode asked when the app opens': 'مفعّل · يُطلب الرمز عند فتح التطبيق', 'Off · anyone holding your phone can open it': 'متوقف · أي شخص يمسك هاتفك يستطيع فتحه', 'Change or turn off the passcode': 'تغيير الرمز أو إيقافه', 'Turn on a passcode': 'تفعيل رمز الدخول', '4 to 6 digits, asked every time the app opens': 'من 4 إلى 6 أرقام، يُطلب عند كل فتح',
