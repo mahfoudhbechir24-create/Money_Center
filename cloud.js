@@ -18,6 +18,8 @@
   }
   firebase.initializeApp(cfg);
   var auth = firebase.auth(), fs = firebase.firestore(), user = null, mode = 'in', readyRes, ready = new Promise(function(r){ readyRes = r; });
+  /* stay signed in on this device until the person signs out; the passcode lock guards day-to-day opening */
+  try{ auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(function(){}); }catch(e){}
   try{ fs.settings({ ignoreUndefinedProperties:true }); }catch(e){}
   try{ fs.enablePersistence({ synchronizeTabs:true }).catch(function(){}); }catch(e){}
   var MSG = { 'auth/invalid-credential':['Wrong email or password.','البريد أو كلمة المرور غير صحيحة.'], 'auth/wrong-password':['Wrong email or password.','البريد أو كلمة المرور غير صحيحة.'], 'auth/user-not-found':['No account with this email.','لا يوجد حساب بهذا البريد.'],
