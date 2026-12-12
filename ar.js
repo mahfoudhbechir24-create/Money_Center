@@ -14,6 +14,7 @@
     'Let’s save your money.': 'لنحافظ على مالك.', 'Saved': 'محفوظ', 'Saving': 'جارٍ الحفظ', 'Connecting': 'جارٍ الاتصال', 'Offline': 'غير متصل', 'Not saved': 'لم يُحفظ',
     'Press': 'اضغط', 'to add ·': 'للإضافة ·', 'to switch': 'للتنقل', 'Loading your money…': 'جارٍ تحميل بياناتك…',
     // home
+    'What did you spend on?': 'على ماذا صرفت؟', 'Save for which goal?': 'تدّخر لأي هدف؟', 'Savings': 'الادخار', 'Back': 'رجوع',
     'Details': 'التفاصيل', 'Done': 'تم', 'Had before': 'كان عندي',
     'Spent by category': 'المصروف حسب الفئة',
     'Face ID': 'بصمة الوجه', 'Open faster on this phone. The passcode still works.': 'فتح أسرع على هذا الهاتف. الرمز يبقى يعمل.', 'Face ID is on': 'تم تفعيل بصمة الوجه', 'Face ID is off': 'تم إيقاف بصمة الوجه', 'Face ID could not be turned on on this device': 'تعذّر تفعيل بصمة الوجه على هذا الجهاز',
@@ -142,6 +143,7 @@
     [/^(.+) left over$/, function (m) { return 'الباقي ' + m[1]; }],
     [/^(.+) on the way$/, function (m) { return m[1] + ' في الطريق'; }],
     [/^(.+) spent$/, function (m) { return 'صُرف ' + m[1]; }],
+    [/^Save (\$.+|.+MRU|.+أوقية)$/, function (m) { return 'حفظ ' + m[1]; }],
     [/^(.+) spent$/, function (m) { return 'صُرف ' + m[1]; }],
     [/^(.+) still to buy$/, function (m) { return 'باقي للشراء ' + m[1]; }],
     [/^(.+) still to pay$/, function (m) { return 'باقي للدفع ' + m[1]; }],
