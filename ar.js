@@ -14,6 +14,7 @@
     'Let’s save your money.': 'لنحافظ على مالك.', 'Saved': 'محفوظ', 'Saving': 'جارٍ الحفظ', 'Connecting': 'جارٍ الاتصال', 'Offline': 'غير متصل', 'Not saved': 'لم يُحفظ',
     'Press': 'اضغط', 'to add ·': 'للإضافة ·', 'to switch': 'للتنقل', 'Loading your money…': 'جارٍ تحميل بياناتك…',
     // home
+    'Spent by category': 'المصروف حسب الفئة',
     'Face ID': 'بصمة الوجه', 'Open faster on this phone. The passcode still works.': 'فتح أسرع على هذا الهاتف. الرمز يبقى يعمل.', 'Face ID is on': 'تم تفعيل بصمة الوجه', 'Face ID is off': 'تم إيقاف بصمة الوجه', 'Face ID could not be turned on on this device': 'تعذّر تفعيل بصمة الوجه على هذا الجهاز',
     'Your profile': 'ملفك الشخصي', 'Tap the picture to change it': 'اضغط على الصورة لتغييرها', 'Remove picture': 'حذف الصورة', 'Phone': 'الهاتف', 'City': 'المدينة', 'Email': 'البريد الإلكتروني', 'Uploading…': 'جارٍ الرفع…', 'That picture could not be added. Try another one.': 'تعذّرت إضافة الصورة. جرّب صورة أخرى.', 'Choose a picture': 'اختر صورة',
     'Sign out': 'تسجيل الخروج', 'You will need your email and password to come back': 'ستحتاج بريدك وكلمة المرور للعودة',
