@@ -14,6 +14,7 @@
     'Let’s save your money.': 'لنحافظ على مالك.', 'Saved': 'محفوظ', 'Saving': 'جارٍ الحفظ', 'Connecting': 'جارٍ الاتصال', 'Offline': 'غير متصل', 'Not saved': 'لم يُحفظ',
     'Press': 'اضغط', 'to add ·': 'للإضافة ·', 'to switch': 'للتنقل', 'Loading your money…': 'جارٍ تحميل بياناتك…',
     // home
+    'By month': 'حسب الشهر', 'Earned on the days you worked, and paid into your account': 'ما كسبته في أيام عملك، وما وصل إلى حسابك', 'Earned': 'المكتسب', 'Paid to you': 'المدفوع لك', 'So far': 'حتى الآن', 'Show all months': 'عرض كل الأشهر', 'Month totals': 'مجاميع الأشهر',
     'What did you spend on?': 'على ماذا صرفت؟', 'Save for which goal?': 'تدّخر لأي هدف؟', 'Savings': 'الادخار', 'Back': 'رجوع',
     'Details': 'التفاصيل', 'Done': 'تم', 'Had before': 'كان عندي',
     'Spent by category': 'المصروف حسب الفئة',
