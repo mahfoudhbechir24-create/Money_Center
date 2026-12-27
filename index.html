@@ -719,9 +719,18 @@ input[type="date"].input::-webkit-date-and-time-value{text-align:start}
 html.ios-app{height:var(--vh);min-height:var(--vh)} html.ios-app body{height:var(--vh)}
 html.ios-app .shell,html.ios-app .lock,html.ios-app .scrim,html.ios-app .auth,html.ios-app .success,html.ios-app .viewer{bottom:auto;height:var(--vh)}
 html.ios-app .tabbar{bottom:auto;top:calc(var(--vh) - 62px - max(14px,env(safe-area-inset-bottom,0px)))}
+/* iPad: the system blurs a strip at the top of home-screen apps; start the app below it */
+html.ios-pad .shell{padding-top:44px;box-sizing:border-box}
+html.ios-pad .lock,html.ios-pad .auth{padding-top:64px}
 html.ios-app .toast{bottom:auto;top:calc(var(--vh) - 140px - env(safe-area-inset-bottom,0px))}
 </style>
-<script>(function(){ if(!window.navigator.standalone) return; var d=document.documentElement; function fit(){ var p=window.innerHeight>=window.innerWidth; d.classList.toggle('ios-app',p); if(p) d.style.setProperty('--vh', Math.max(window.innerHeight, window.screen.height)+'px'); } fit(); window.addEventListener('resize',fit); window.addEventListener('orientationchange',function(){ setTimeout(fit,300); }); })();</script>
+<script>(function(){ if(!window.navigator.standalone) return; var d=document.documentElement;
+  /* Home-screen mode on iPhone and iPad lays the page out one status bar short and leaves an empty band at the bottom.
+     Measure the real screen (portrait or landscape) and size the app from it. A resized iPad window keeps its own height. */
+  function fit(){ var s=window.screen, lo=Math.min(s.width,s.height), hi=Math.max(s.width,s.height), p=window.innerHeight>=window.innerWidth, full=p?hi:lo, h=window.innerHeight;
+    d.classList.add('ios-app'); d.classList.toggle('ios-pad', lo>=700);
+    d.style.setProperty('--vh', ((full-h)>=0 && (full-h)<=64 ? full : h)+'px'); }
+  fit(); window.addEventListener('resize',fit); window.addEventListener('orientationchange',function(){ setTimeout(fit,300); }); })();</script>
 
 </head>
 <body>
@@ -1202,7 +1211,7 @@ function moreView(){
       <button class="li" data-act="reset" style="color:var(--danger)">${ico('reset')}<span class="grow"><b>Start over from $0</b><small style="color:var(--muted)">Deletes all transactions and loans</small></span></button>`)}
     </div>
     <div id="dataBox"></div>
-    <p class="small muted" data-notr style="text-align:center;margin:0">Version Dec 24, 07:12</p>
+    <p class="small muted" data-notr style="text-align:center;margin:0">Version Dec 26, 22:53</p>
   </div>`;
 }
 /* ---------- app lock ---------- */
